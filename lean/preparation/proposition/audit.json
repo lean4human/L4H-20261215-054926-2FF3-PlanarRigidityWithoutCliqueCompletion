@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The graph has eighteen edges on nine vertices, exceeding the planar minimal count fifteen.",
+      "clause": "planarexample",
+      "conclusion": "The unique triangle is on the expected labels, there is no first four-clique fill, and every admissible placement has full planar rank.",
+      "definitions": "The two parts occupy labels zero through three and four through seven, with one cross edge removed and three edges incident to label eight.",
+      "dependencies": "The Bolker and Roth stress replaces the deleted edge's row, after which Kalai identifies full rank by completion.",
+      "hypotheses": "General position is the condition on each subset of at most three planar points, without the planar minimal edge count.",
+      "nonvacuity": "A parabola realization at distinct labels is in general position and provides an explicit admissible placement.",
+      "quantifiers": "The target fixes the nine labelled vertices and ranges over every general-position real planar realization of this specific graph.",
+      "scope_and_credit": "Dubin and Peled give the explicit example on pages fourteen and fifteen to show the need for minimality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6a857c7b726bd3d053d59c9ee093d11b908b09f218acf46d3692d41d1e380612",
+  "repository": "lean4human/L4H-20261215-054926-2FF3-PlanarRigidityWithoutCliqueCompletion",
+  "reviewer_operation": "site-review-8CaxcuHXa7BjPDeD3k89Sc9pTNP9rcoaEk6pLF0HDQY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target fixes the nine labelled vertices and ranges over every general-position real planar realization of this specific graph. The unique triangle is on the expected labels, there is no first four-clique fill, and every admissible placement has full planar rank. The Bolker and Roth stress replaces the deleted edge's row, after which Kalai identifies full rank by completion. Dubin and Peled give the explicit example on pages fourteen and fifteen to show the need for minimality.",
+  "source_digest": "1ab6e2988dc08c5296589d328a7ff0e4a6a005f20ac5e842fcafe6ad462eb938",
+  "target_id": "proposition"
+}
