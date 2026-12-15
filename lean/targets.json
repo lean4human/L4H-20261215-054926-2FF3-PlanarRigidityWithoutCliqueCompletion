@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FF3-PlanarRigidityWithoutCliqueCompletion",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b4c8505c66bb80f5d3106e5c8bb02c191aa2a4cbd3ff3cf2b527b98af2cb326d",
+      "source": {
+        "revision": "48e0630a639b96349b695422a0f4a50b52dd4e30",
+        "path": "README.md",
+        "sha256": "1ab6e2988dc08c5296589d328a7ff0e4a6a005f20ac5e842fcafe6ad462eb938",
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 14, Example 4.3",
+        "prior_credit": "Dubin and Peled give the construction and stress argument in Example 4.3."
+      },
+      "reading": {
+        "en": {
+          "statement": "Its only triangle is $\\{1,4,8\\}$. No missing edge can start a $K_4$ completion, so the graph is not weakly saturated. Every planar realization in general position has rigidity rank $15$.",
+          "title": "A planar counterexample without minimality",
+          "value": "The example shows why minimality is required for the planar converse."
+        },
+        "zh": {
+          "statement": "唯一三角形是 $\\{1,4,8\\}$。没有缺边可启动 $K_4$ 补边，故图不弱饱和。任意平面一般位置实现的刚性矩阵秩均为 $15$。",
+          "title": "去掉极小性后的平面反例",
+          "value": "此例说明平面逆命题需要极小性。"
+        }
+      }
+    }
+  }
 }
