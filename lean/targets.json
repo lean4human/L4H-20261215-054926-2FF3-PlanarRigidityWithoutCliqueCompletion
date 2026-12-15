@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "b4c8505c66bb80f5d3106e5c8bb02c191aa2a4cbd3ff3cf2b527b98af2cb326d",
-      "source": {
-        "revision": "48e0630a639b96349b695422a0f4a50b52dd4e30",
-        "path": "README.md",
-        "sha256": "1ab6e2988dc08c5296589d328a7ff0e4a6a005f20ac5e842fcafe6ad462eb938",
-        "authors": [
-          "Oren Dubin",
-          "Yuval Peled"
-        ],
-        "locator": "p. 14, Example 4.3",
-        "prior_credit": "Dubin and Peled give the construction and stress argument in Example 4.3."
-      },
       "reading": {
         "en": {
           "statement": "Its only triangle is $\\{1,4,8\\}$. No missing edge can start a $K_4$ completion, so the graph is not weakly saturated. Every planar realization in general position has rigidity rank $15$.",
@@ -36,7 +23,44 @@
           "title": "去掉极小性后的平面反例",
           "value": "此例说明平面逆命题需要极小性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The graph has eighteen edges and the planar minimal count is fifteen.",
+        "correspondence": {
+          "conclusion": "Its only triangle is $\\{1,4,8\\}$. No missing edge can start a $K_4$ completion, so the graph is not weakly saturated. Every planar realization in general position has rigidity rank $15$.",
+          "correspondence": "The symmetrized adjacency relation inserts exactly three new edges. Increasing triples count each triangle once. Absence of a first step and noncompletion are both asserted.",
+          "definitions": "Take the complete bipartite graph on $\\{0,1,2,3\\}$ and $\\{4,5,6,7\\}$, remove the edge between $0$ and $4$, and add vertex $8$ adjacent exactly to $0,1,4$.",
+          "hypotheses": "The deleted edge joins the first labels of opposite parts.",
+          "reviewer": "site-review-8CaxcuHXa7BjPDeD3k89Sc9pTNP9rcoaEk6pLF0HDQY",
+          "scope": "p. 14, Example 4.3",
+          "source_statement": "Example 4.3. To see why Theorem 1.5 requires minimality, start with K4,4 with parts\nA,B, delete an edge xy with x∈A and y ∈B, and add a vertex v adjacent to x,y and\na third vertex z ∈A. The resulting graph Ghas only one triangle, vyz, so it contains no\ncopy of K4 minus an edge. Thus K4-percolation cannot start.\nTo see that every general-position realization of Gin the plane is infinitesimally rigid,"
+        },
+        "dependencies": "Finite adjacency, transitive closure, affine independence and rank.",
+        "domains": "A fixed graph on nine labels and arbitrary real planar placements.",
+        "evidence": {
+          "audit_sha256": "61b45941482fe96dd15a489b870fc26ccc349b0e537222efc454a2caa6e0c28e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6a857c7b726bd3d053d59c9ee093d11b908b09f218acf46d3692d41d1e380612"
+        },
+        "nonvacuity": "Nine points on a parabola with distinct first coordinates are in general position.",
+        "preparer": "site-publication-48e0630a639b96349b695422a0f4a50b52dd4e30",
+        "reviewer": "site-review-8CaxcuHXa7BjPDeD3k89Sc9pTNP9rcoaEk6pLF0HDQY",
+        "source_sha256": "1ab6e2988dc08c5296589d328a7ff0e4a6a005f20ac5e842fcafe6ad462eb938",
+        "target_digest": "b4c8505c66bb80f5d3106e5c8bb02c191aa2a4cbd3ff3cf2b527b98af2cb326d"
+      },
+      "source": {
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "p. 14, Example 4.3",
+        "path": "README.md",
+        "prior_credit": "Dubin and Peled give the construction and stress argument in Example 4.3.",
+        "revision": "48e0630a639b96349b695422a0f4a50b52dd4e30",
+        "sha256": "1ab6e2988dc08c5296589d328a7ff0e4a6a005f20ac5e842fcafe6ad462eb938"
+      },
+      "state": "ready",
+      "target_digest": "b4c8505c66bb80f5d3106e5c8bb02c191aa2a4cbd3ff3cf2b527b98af2cb326d"
     }
   }
 }
